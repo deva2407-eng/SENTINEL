@@ -1,0 +1,40 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Databases and SQLite journals
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+
+# Local editor and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Archived and backup material
+_backups/
+_legacy_prototype/
+
+# Review separately before publishing
+SENTINEL_Prompt_History.pdf
+*.tsbuildinfo

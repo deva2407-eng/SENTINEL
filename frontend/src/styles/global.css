@@ -1,0 +1,118 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: var(--sentinel-navy);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background-color: var(--sentinel-navy);
+    color: var(--ink-primary);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--sentinel-cyan);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+/* Signature reference atmosphere */
+.sentinel-hero-canvas {
+  background:
+    radial-gradient(ellipse 52% 58% at 74% 46%, rgba(19, 217, 232, 0.14), transparent 62%),
+    radial-gradient(ellipse 40% 44% at 18% 88%, rgba(183, 244, 90, 0.06), transparent 58%),
+    linear-gradient(180deg, #050c14 0%, #07131d 68%, #07131d 100%);
+}
+
+.sentinel-grid-overlay {
+  background-image:
+    linear-gradient(rgba(130, 194, 204, 0.065) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(130, 194, 204, 0.065) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), transparent 92%);
+}
+
+.sentinel-gradient-alert {
+  background: linear-gradient(96deg, #b7f45a 4%, #5ce8ce 56%, #13d9e8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sentinel-surface {
+  background: linear-gradient(160deg, rgba(14, 32, 48, 0.72), rgba(7, 19, 29, 0.92));
+  border: 1px solid var(--border-hairline);
+}
+
+.sentinel-surface-elevated {
+  background: linear-gradient(155deg, rgba(17, 38, 56, 0.85), rgba(9, 23, 35, 0.96));
+  border: 1px solid var(--border-subtle);
+}
+
+@keyframes sentinelPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.88);
+  }
+}
+
+@keyframes sentinelFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sentinel-pulse {
+  animation: sentinelPulse 2.4s ease-in-out infinite;
+}
+
+.animate-sentinel-fade-up {
+  animation: sentinelFadeUp 340ms var(--ease-out-quint) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-sentinel-pulse,
+  .animate-sentinel-fade-up {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

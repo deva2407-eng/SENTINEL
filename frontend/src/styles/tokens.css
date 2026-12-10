@@ -1,0 +1,54 @@
+:root {
+  /* Core Brand Palette */
+  --sentinel-navy-deep: #050c14;
+  --sentinel-navy: #07131d;
+  --sentinel-navy-elevated: #0a1926;
+  --sentinel-navy-surface: #0e2030;
+  --sentinel-navy-hover: #13293d;
+
+  --sentinel-cyan: #13d9e8;
+  --sentinel-cyan-bright: #4beaf5;
+  --sentinel-cyan-soft: rgba(19, 217, 232, 0.14);
+  --sentinel-cyan-border: rgba(19, 217, 232, 0.28);
+
+  --sentinel-lime: #b7f45a;
+  --sentinel-lime-bright: #cafa7e;
+  --sentinel-lime-soft: rgba(183, 244, 90, 0.12);
+  --sentinel-lime-border: rgba(183, 244, 90, 0.36);
+
+  /* Semantic Alert Severity (restrained, high-legibility) */
+  --severity-critical: #f04444;
+  --severity-high: #f59e0b;
+  --severity-medium: #eab308;
+  --severity-low: #5bb8c9;
+
+  /* Ink & Neutrals */
+  --ink-primary: #eef5f7;
+  --ink-secondary: #9fb3bc;
+  --ink-muted: #6e8590;
+  --ink-subtle: #4b616c;
+
+  /* Borders */
+  --border-hairline: rgba(164, 206, 214, 0.10);
+  --border-subtle: rgba(164, 206, 214, 0.16);
+  --border-strong: rgba(164, 206, 214, 0.26);
+
+  /* Typography */
+  --font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion Timings */
+  --motion-micro: 150ms;
+  --motion-page: 220ms;
+  --motion-reveal: 340ms;
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-micro: 0ms;
+    --motion-page: 0ms;
+    --motion-reveal: 0ms;
+  }
+}
